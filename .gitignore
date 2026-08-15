@@ -1,0 +1,10 @@
+target/
+local/
+project/target/
+project/project/
+.bsp/
+.idea/
+.metals/
+.vscode/
+.DS_Store
+*.log

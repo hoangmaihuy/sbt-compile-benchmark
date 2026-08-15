@@ -1,0 +1,10 @@
+target/
+local/
+m*/target/
+app/target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.DS_Store
+*.log
