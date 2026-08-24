@@ -1,0 +1,5 @@
+-Xmx16G
+-Xms4G
+-XX:+UseG1GC
+-Xss8m
+-XX:ReservedCodeCacheSize=512m
